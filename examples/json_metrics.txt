@@ -1,0 +1,15 @@
+{"cpu": 45.2, "memory": 78.3, "disk": 62.5}
+{"cpu": 47.8, "memory": 79.1, "disk": 62.5}
+{"cpu": 52.3, "memory": 81.2, "disk": 62.7}
+{"cpu": 48.9, "memory": 80.5, "disk": 62.8}
+{"cpu": 51.2, "memory": 82.3, "disk": 63.1}
+{"cpu": 49.7, "memory": 83.1, "disk": 63.2}
+{"cpu": 53.4, "memory": 84.2, "disk": 63.2}
+{"cpu": 50.1, "memory": 83.8, "disk": 63.5}
+{"cpu": 48.5, "memory": 85.1, "disk": 63.7}
+{"cpu": 51.8, "memory": 84.7, "disk": 63.8}
+{"cpu": 49.3, "memory": 86.2, "disk": 64.0}
+{"cpu": 52.7, "memory": 87.1, "disk": 64.1}
+{"cpu": 50.9, "memory": 86.8, "disk": 64.3}
+{"cpu": 48.2, "memory": 87.5, "disk": 64.5}
+{"cpu": 51.5, "memory": 88.3, "disk": 64.7}
